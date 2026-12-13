@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>scratchcoat: a live design studio for any web UI</title>
+<meta name="description" content="One script tag turns any web UI into a live design studio. Try alternative designs, components and animations on the real page, then export JSON, CSS or a prompt for your coding agent.">
+<meta property="og:title" content="scratchcoat">
+<meta property="og:description" content="One script tag turns any web UI into a live design studio.">
+<meta property="og:image" content="https://hudsonshank.github.io/scratchcoat/images/01-hero-frost.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg:#f4f6fb; --text:#121826; --muted:#5b6478; --line:#e1e6f0; --accent:#2f6fed; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1118; --text:#eef1f7; --muted:#97a0b5; --line:#232a38; --accent:#7ea3ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { display: flex; align-items: center; gap: 14px; }
+  header img { width: 56px; height: 56px; object-fit: cover; object-position: right bottom; border-radius: 16px; }
+  h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.05; margin: 28px 0 12px; letter-spacing: -0.02em; }
+  .lead { font-size: 20px; color: var(--muted); max-width: 720px; margin: 0 0 28px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: transparent; transition: transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -10px rgba(0,0,0,.35); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .hero { width: 100%; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 48px 0; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  pre { background: #0f1420; color: #e6ebf5; padding: 18px 20px; border-radius: 12px; overflow-x: auto; font: 14px/1.5 ui-monospace, Consolas, monospace; }
+  h2 { margin: 56px 0 12px; font-size: 26px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="images/00-bubble.png" alt=""><strong>scratchcoat</strong></header>
+  <h1>Give your UI a fresh coat of paint.</h1>
+  <p class="lead">One script tag turns any web UI into a live design studio. Flip between alternative designs, try new components and animations on the real page, then export exactly what you chose for your coding agent.</p>
+  <div class="cta">
+    <a class="btn primary" href="demo/jobline/?open=1#/dashboard">Try the live demo →</a>
+    <a class="btn" href="demo/fieldbook/">Minimal demo</a>
+    <a class="btn" href="https://github.com/hudsonshank/scratchcoat">GitHub</a>
+  </div>
+  <img class="hero" src="images/demo.gif" alt="Opening the studio, switching designs, previewing job cards live and peeking at the original" width="960">
+
+  <div class="grid">
+    <div class="card"><h3>Current / A / B / C</h3><p>The design as built and three real alternatives, one click apart.</p></div>
+    <div class="card"><h3>Decisions</h3><p>Hover a proposed component or animation to see it on the live page. Click to keep it.</p></div>
+    <div class="card"><h3>Play on page</h3><p>Run entrance, dialog, toast and skeleton motion on the real UI with your settings.</p></div>
+    <div class="card"><h3>Before / after</h3><p>Hold Alt+Shift+P to peek at the original. Tap to toggle.</p></div>
+    <div class="card"><h3>Export for agents</h3><p>JSON, CSS variables, or a ready-to-paste prompt for Claude Code, Codex and friends.</p></div>
+    <div class="card"><h3>One file, offline</h3><p>No build, no dependencies, no network calls. Works from file://.</p></div>
+  </div>
+
+  <h2>Use it on your own app</h2>
+  <p>Add one line to a scratch copy of your page, last in the body:</p>
+  <pre>&lt;script src="https://hudsonshank.github.io/scratchcoat/studio/scratchcoat.js"&gt;&lt;/script&gt;</pre>
+  <p>Or download <a href="studio/scratchcoat.js" download>scratchcoat.js</a> and keep it local. Want smarter alternatives for your app? See the <a href="https://github.com/hudsonshank/scratchcoat/blob/main/docs/API.md">host API</a>.</p>
+
+  <footer>MIT licensed · made by <a href="https://github.com/hudsonshank">Hudson Shank</a> · demo apps use made-up companies and data</footer>
+</div>
+</body>
+</html>

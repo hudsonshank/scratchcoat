@@ -13,6 +13,8 @@ One script tag turns any web UI into a live design studio. Drag sliders, flip be
 ![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Works offline](https://img.shields.io/badge/works-offline-8b7bff)
 
+**[▶ Try the live demo](https://hudsonshank.github.io/scratchcoat/demo/jobline/?open=1#/dashboard)** · [Project page](https://hudsonshank.github.io/scratchcoat/)
+
 <img src="docs/images/demo.gif" width="900" alt="Opening the studio, switching between designs, previewing job cards live and peeking at the original">
 
 </div>
@@ -52,6 +54,10 @@ It is built for the agent era. Your coding agent makes a scratch copy of the app
 
 ## Try it in 10 seconds
 
+**In your browser:** open the [live demo](https://hudsonshank.github.io/scratchcoat/demo/jobline/?open=1#/dashboard). Nothing to install.
+
+**Locally:**
+
 ```bash
 git clone https://github.com/hudsonshank/scratchcoat
 ```
@@ -70,6 +76,12 @@ Both demos use made-up companies and synthetic data.
 
    ```html
    <script src="path/to/scratchcoat.js"></script>
+   ```
+
+   Or load it straight from the hosted copy, with no download:
+
+   ```html
+   <script src="https://hudsonshank.github.io/scratchcoat/studio/scratchcoat.js"></script>
    ```
 
 3. **Open the page** and click the bubble. That's it. The studio scans the page and builds its controls from what it finds.
