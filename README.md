@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/00-bubble.png" width="220" alt="The scratchcoat bubble sitting in the corner of an app">
+<img src="docs/images/logo.png" width="140" alt="scratchcoat logo: the studio's paint palette bubble">
 
 # scratchcoat
 
@@ -160,6 +160,7 @@ pip install playwright && playwright install chromium
 python tests/qa.py           # 53 end-to-end checks on both demos
 python tests/smoke_minimal.py  # the README snippet on a bare page
 python docs/shoot.py         # regenerate README screenshots and the GIF (gif needs ffmpeg)
+python docs/logo.py          # regenerate the logo from the live bubble (needs pillow)
 python tools/embed_fonts.py  # after changing studio/fonts
 ```
 
