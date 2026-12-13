@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minimal host (README example)</title>
+<style>
+  :root { --chart-h: 200px; }
+  body { font-family: system-ui, sans-serif; margin: 32px; }
+  .logo { width: 32px; height: 32px; background: #2f6fed; border-radius: 8px; }
+  .chart { height: var(--chart-h); background: #eef2f8; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+  .late { color: #c0392b; }
+</style>
+<!-- The snippet below is the one in README.md, verbatim apart from the shortened "how" text. -->
+<script>
+window.SCRATCH_DESIGNS = {
+  current: { name: "Current", radius: 8, font: "System", palette: "slate", accent: "#2f6fed", mode: "light" },
+  a: { name: "Calm editorial", radius: 14, font: "Aptos", headFont: "Georgia", palette: "paper", accent: "#b5452a" },
+  b: { name: "Dense pro", radius: 4, density: 11, palette: "ink", mode: "dark", accent: "#8b7bff" },
+  c: { name: "Soft & friendly", radius: 22, shadow: 55, palette: "sage", motionStyle: "Spring" },
+};
+window.SCRATCH_CONTROLS = [
+  { label: "Chart height", var: "--chart-h", type: "range", min: 160, max: 360, step: 10, unit: "px" },
+  { label: "Logo color", selector: ".logo", prop: "background-color", type: "color" },
+];
+window.SCRATCH_DECISIONS = [{
+  id: "jobs-cards", kind: "component", title: "Jobs table → job cards", target: "main table",
+  why: "Status and due date sit right under the job name instead of four columns away.",
+  options: [
+    { id: "cards", label: "Job cards", how: "Render jobs as a grid of cards.",
+      apply: (h) => h.tableCards("main table", { label: "Jobs" }) },
+    { id: "rail", label: "Status rail", css: "tbody tr:has(.late) td:first-child{box-shadow:inset 4px 0 red}" },
+  ],
+}];
+</script>
+</head>
+<body>
+<header><div class="logo"></div><h1>Jobs</h1></header>
+<main>
+  <div class="chart"></div>
+  <table>
+    <thead><tr><th>Job</th><th>Customer</th><th>Status</th><th>Due</th></tr></thead>
+    <tbody>
+      <tr><td>Boiler swap</td><td>Example Co</td><td class="late">Late</td><td>Jan 4</td></tr>
+      <tr><td>RTU startup</td><td>Sample LLC</td><td>On track</td><td>Jan 9</td></tr>
+      <tr><td>Chiller PM</td><td>Demo Inc</td><td>On track</td><td>Jan 12</td></tr>
+    </tbody>
+  </table>
+</main>
+<script src="../../studio/scratchcoat.js"></script>
+</body>
+</html>
